@@ -1,0 +1,5 @@
+.env
+sites.md
+.seen.json
+agent.log
+__pycache__/
