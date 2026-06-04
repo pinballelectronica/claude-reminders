@@ -1,0 +1,23 @@
+# Scraper Sites
+#
+# Each ## section defines one site to monitor.
+# Format:
+#   ## <full URL>
+#   keywords: comma, separated, list of phrases
+#   images: true   ← omit or set false to skip image OCR
+#
+# The agent scans page text for keywords on every run.
+# With images: true it also downloads <img> elements and
+# asks Claude Haiku whether any keyword appears in them.
+
+## https://example.com/news
+keywords: product recall, safety warning, urgent
+images: false
+
+## https://reddit.com/r/technology/new
+keywords: data breach, zero-day, CVE
+images: false
+
+## https://somesite.com/gallery
+keywords: sold out, limited edition, restock
+images: true
